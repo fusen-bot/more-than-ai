@@ -1,0 +1,28 @@
+{
+  "songs": [
+    {
+      "id": 1,
+      "title": "电子节奏",
+      "artist": "DJ星火",
+      "genre": "电子舞曲",
+      "duration": "3:30",
+      "file_path": "/music/electronic_rhythm.mp3"
+    },
+    {
+      "id": 2,
+      "title": "流行混音",
+      "artist": "DJ星火",
+      "genre": "流行",
+      "duration": "4:15",
+      "file_path": "/music/pop_remix.mp3"
+    },
+    {
+      "id": 3,
+      "title": "嘻哈节拍",
+      "artist": "DJ星火",
+      "genre": "嘻哈",
+      "duration": "3:45",
+      "file_path": "/music/hip_hop_beat.mp3"
+    }
+  ]
+}
